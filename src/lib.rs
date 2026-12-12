@@ -27,3 +27,6 @@ impl Event {
             && chars.all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || b"_.-".contains(&c))
     }
 }
+
+pub mod client;
+pub use client::{BotClient,QueuedEvent,SendMessage,SendReceipt};
